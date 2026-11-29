@@ -1,0 +1,80 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "0": "minecraft:block/viola_parasi_viola_paras-2",
+    "0_up": "minecraft:block/viola_parasi_viola_paras_2_custom1",
+    "particle": "minecraft:block/viola_parasi_viola_paras-2"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        7,
+        3
+      ],
+      "to": [
+        14,
+        7,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0,
+            14,
+            4.75,
+            16
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            2.75,
+            4.5,
+            13.25,
+            11.5
+          ],
+          "texture": "#0_up",
+          "rotation": 270
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "texture": "#0"
+        }
+      },
+      "name": "cube"
+    }
+  ]
+}
